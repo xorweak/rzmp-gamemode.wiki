@@ -5,6 +5,8 @@ RZ:MP - Revolucion Zombie MultiPlayer es un servidor orientado en un post-apocal
 * En este documento se detallaran las características técnicas del servidor.
 
 ## Indice técnico
+- Servidor
+  * Configuración
 - Usuarios
   * VIP
 - Administración
