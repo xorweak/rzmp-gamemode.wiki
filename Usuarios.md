@@ -20,7 +20,7 @@ Un usuario tiene, además de su cuenta:
   * money
   * createdAt
   * updatedAt
-- users_stats (Estadísticas del jugador)
+- users_stat (Estadísticas del jugador)
   * user_id
   * zombieKills
   * humanKills
