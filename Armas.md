@@ -1,0 +1,41 @@
+- users_weapon (Armas del jugador)
+  * user_id
+  * slot0
+  * slot1
+  * slot2
+  * slot3
+  * slot4
+  * slot5
+  * slot6
+  * slot7
+  * slot8
+  * slot9
+  * slot10
+  * slot11
+  * slot12
+  * ammo0
+  * ammo1
+  * ammo2
+  * ammo3
+  * ammo4
+  * ammo5
+  * ammo6
+  * ammo7
+  * ammo8
+  * ammo9
+  * ammo10
+  * ammo11
+  * ammo12
+  * createdAt
+  * updatedAt
+
+- dropped_weapon
+  * num
+  * weaponid
+  * ammo
+  * respawnable
+  * taken
+  * takenAt
+  * droppedAt
+  * createdAt
+  * updatedAt
